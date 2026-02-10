@@ -1,0 +1,18 @@
+[general]
+name=Demand Allocator
+qgisMinimumVersion=3.18
+description=Allocates demand points from house polygons to the nearest pipe network lines, generating house load points and reference connection lines for water/sewer utility planning.
+version=1.0.0
+author=Haqqan Uddin
+email=haqqanuddin18@gmail.com
+repository=https://github.com/HaqqanUddin/demand_allocator
+homepage=https://github.com/HaqqanUddin/demand_allocator
+tracker=https://github.com/HaqqanUddin/demand_allocator/issues
+about=This plugin snaps house polygon centroids to pipe lines, clusters nearby points, creates aggregated demand/load points, and draws reference lines from each house to its assigned demand point. Ideal for urban water supply, sewer design, and infrastructure analysis.
+category=Vector
+tags=demand allocation, house load, pipe network, snapping, clustering, water utilities, sewer, urban planning, infrastructure
+icon=icon.png
+experimental=True
+deprecated=False
+server=False
+hasProcessingProvider=yes
